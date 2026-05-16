@@ -1,0 +1,19 @@
+# Maven output
+target/
+
+# IntelliJ / VSCode metadata
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment / secrets
+.env
+
+# Java compiled classes (if any accidental)
+*.class
